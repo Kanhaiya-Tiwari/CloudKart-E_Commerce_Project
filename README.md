@@ -99,7 +99,7 @@ sudo ./aws/install
 First, clone this repo to your local machine:<br/>
 ```bash
 git clone https://github.com/Kanhaiya-Tiwari/CloudKart-E_Commerce_Project.git
-cd terraform
+cd CloudKart-E_Commerce_Project/terraform
 ```
 2. **Generate SSH Key Pair:**
 Create a new SSH key to access your EC2 instance:
