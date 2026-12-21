@@ -56,7 +56,7 @@ CloudKart follows a three-tier architecture pattern:
 
 ### 1. Install Terraform
 * Install Terraform<br/>
-#### Linux & macOS
+#### Ubuntu/Debian Linux
 ```bash
 curl -fsSL https://apt.releases.hashicorp.com/gpg | sudo apt-key add -
 sudo apt-add-repository "deb [arch=amd64] https://apt.releases.hashicorp.com $(lsb_release -cs) main"
@@ -71,7 +71,7 @@ terraform -v
 terraform init
 ```
 ### 2. Install AWS CLI
-AWS CLI (Command Line Interface) allows you to interact with AWS services directly from the command line.
+AWS CLI (Command Line Interface) allows you to interact with AWS services directly from the command line. The following commands are for Linux x86-64:
 
 ```bash
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
