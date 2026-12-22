@@ -226,7 +226,7 @@ sudo systemctl status jenkins
 > > In **General**<br/>
 > > - **Description:** CloudKart<br/>
 > > - **Check the box:** `GitHub project`<br/>
-> > - **GitHub Repo URL:** `https://github.com/kanhaiyatiwari/cloudkart-app`<br/>
+> > - **GitHub Repo URL:** `https://github.com/Kanhaiya-Tiwari/CloudKart-E_Commerce_Project`<br/>
 >
 > > In **Trigger**<br/>
 > > - **Check the box:**`GitHub hook trigger for GITScm polling`<br/>
@@ -234,7 +234,7 @@ sudo systemctl status jenkins
 > > In **Pipeline**<br/>
 > > - **Definition:** `Pipeline script from SCM`<br/>
 > > - **SCM:** `Git`<br/>
-> > - **Repository URL:** `https://github.com/kanhaiyatiwari/cloudkart-app`<br/>
+> > - **Repository URL:** `https://github.com/Kanhaiya-Tiwari/CloudKart-E_Commerce_Project`<br/>
 > > - **Credentials:** `github-credentials`<br/>
 > > - **Branch:** master<br/>
 > > - **Script Path:** `Jenkinsfile`<br/>
