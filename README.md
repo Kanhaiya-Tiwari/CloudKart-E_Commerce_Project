@@ -210,7 +210,7 @@ sudo systemctl status jenkins
 > Scroll to Global Pipeline Libraries section
 >
 > - **Add a New Shared Library:** 
-> - **Name:** shared
+> - **Name:** Shared (must match `@Library('Shared')` in the Jenkinsfile)
 > - **Default Version:** main
 > - **Project Repository URL:** `https://github.com/kanhaiyatiwari/jenkins-shared-libraries`.
 >
