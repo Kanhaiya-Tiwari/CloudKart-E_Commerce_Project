@@ -67,9 +67,8 @@ sudo apt-get update && sudo apt-get install terraform
 terraform -v
 ```
 ### Initialize Terraform
-```bash
-terraform init
-```
+After cloning the repository, run `terraform init` from the `terraform` directory as described in [Getting Started](#getting-started).
+
 ### 2. Install AWS CLI
 AWS CLI (Command Line Interface) allows you to interact with AWS services directly from the command line. The following commands are for Linux x86-64:
 
