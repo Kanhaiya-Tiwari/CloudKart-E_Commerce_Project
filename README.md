@@ -153,6 +153,10 @@ kubectl get nodes
 ```
 
 ## Jenkins Setup Steps
+
+> [!WARNING]
+> The `Secret Scanning (TruffleHog)` stage currently only prints messages; it does not run a secret scanner. The SonarQube and Trivy commands use `|| true`, so their failures do not fail the build. Review scan output separately and configure a real secret scan before relying on this pipeline for security checks.
+
 > [!TIP]
 > Check if jenkins service is running:
 
