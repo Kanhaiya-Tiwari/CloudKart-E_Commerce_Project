@@ -154,6 +154,9 @@ kubectl get nodes
 
 ## Jenkins Setup Steps
 
+> [!CAUTION]
+> The pipeline runs `docker system prune -af` during cleanup. This removes unused Docker resources across the Jenkins agent's Docker daemon, including images and build cache used by other jobs. Review or change this cleanup before running on a shared agent.
+
 > [!WARNING]
 > The `Secret Scanning (TruffleHog)` stage currently only prints messages; it does not run a secret scanner. The SonarQube and Trivy commands use `|| true`, so their failures do not fail the build. Review scan output separately and configure a real secret scan before relying on this pipeline for security checks.
 
