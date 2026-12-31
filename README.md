@@ -105,7 +105,7 @@ Create a new SSH key to access your EC2 instance:
 ```bash
 ssh-keygen -f terra-key
 ```
-This will prompt you to create a new key file named terra-key.
+This creates a private key named `terra-key` and a public key named `terra-key.pub`. The Terraform configuration reads `cloudkart-key.pub`, so ensure that file contains the matching public key before applying. Check any existing key before replacing it, and never commit the private key.
 
 3. **Private key permission:** Change your private key permission:
 ```bash
